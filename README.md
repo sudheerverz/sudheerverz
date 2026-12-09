@@ -7,7 +7,7 @@
 <br/>
 
 <!-- Real-time Terminal Typing Animation (Full Width - No Cutoff) -->
-<a href="https://binayakverz.com">
+<a href="https://sudheerverz.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3200&pause=1000&color=00F0FF&center=true&vCenter=true&width=950&lines=EXPLORING+THE+UNSEEN.+QUESTIONING+WHAT+EVERYONE+ACCEPTS.;SUDHEER+KUMAR+-+FULL+STACK+SOFTWARE+DEVELOPER;INDEPENDENT+RESEARCHER+AT+BINAYAKVERZ;BEYOND+ALGORITHMS+IS+THE+CONVERSATION." alt="Typing Stream" />
 </a>
 
@@ -15,7 +15,7 @@
 
 <!-- 3D Metallic Quick-Access Gateway Plates (Blue, Pink & Gray Theme) -->
 <p align="center">
-  <a href="https://sudheerverz.com" target="_blank"><img src="https://img.shields.io/badge/MAINFRAME-binayakverz.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" /></a>
+  <a href="https://sudheerverz.com" target="_blank"><img src="https://img.shields.io/badge/MAINFRAME-sudheerverz.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" /></a>
   <a href="https://sudheerverz.substack.com" target="_blank"><img src="https://img.shields.io/badge/SUBSTACK-Research_Essays-EC4899?style=for-the-badge&logo=substack&logoColor=white&labelColor=1E293B" /></a>
   <a href="https://sudheerverz.medium.com" target="_blank"><img src="https://img.shields.io/badge/MEDIUM-Perspectives-64748B?style=for-the-badge&logo=medium&logoColor=white&labelColor=1E293B" /></a>
 </p>
@@ -136,7 +136,7 @@
 <div align="center">
 
 <h3>⚡ Connect With Sudheer Kumar</h3>
-<p style="color: #94A3B8; font-size: 13px;">Follow for full-stack architecture insights, code repositories, and updates across platforms (User ID: <b>@sudhirverz</b>)</p>
+<p><sub>Follow for full-stack architecture insights, code repositories, and updates across platforms (User ID: <b>@sudheerverz</b>)</sub></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/sudheerverz" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" /></a>
