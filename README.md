@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Image 1. Banner (UNCHANGED) -->
-<img src="Banner.png" width="100%" alt="BINAYAKVERZ | Exploring The Unseen" />
+<img src="Banner.png" width="100%" alt="SUDHEERVERZ| Exploring The Unseen" />
 
 <br/>
 <br/>
@@ -15,9 +15,9 @@
 
 <!-- 3D Metallic Quick-Access Gateway Plates (Blue, Pink & Gray Theme) -->
 <p align="center">
-  <a href="https://binayakverz.com" target="_blank"><img src="https://img.shields.io/badge/MAINFRAME-binayakverz.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" /></a>
-  <a href="https://binayakverz.substack.com" target="_blank"><img src="https://img.shields.io/badge/SUBSTACK-Research_Essays-EC4899?style=for-the-badge&logo=substack&logoColor=white&labelColor=1E293B" /></a>
-  <a href="https://binayakverz.medium.com" target="_blank"><img src="https://img.shields.io/badge/MEDIUM-Perspectives-64748B?style=for-the-badge&logo=medium&logoColor=white&labelColor=1E293B" /></a>
+  <a href="https://sudheerverz.com" target="_blank"><img src="https://img.shields.io/badge/MAINFRAME-binayakverz.com-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E293B" /></a>
+  <a href="https://sudheerverz.substack.com" target="_blank"><img src="https://img.shields.io/badge/SUBSTACK-Research_Essays-EC4899?style=for-the-badge&logo=substack&logoColor=white&labelColor=1E293B" /></a>
+  <a href="https://sudheerverz.medium.com" target="_blank"><img src="https://img.shields.io/badge/MEDIUM-Perspectives-64748B?style=for-the-badge&logo=medium&logoColor=white&labelColor=1E293B" /></a>
 </p>
 
 <!-- 3D Fluid Blue, Pink & Gray Gradient Wave -->
@@ -34,7 +34,7 @@
       <br/><br/>
       <h4>🌌 Exploring the Unseen. Questioning What Everyone Accepts.</h4>
       <p>The world is full of questions we rarely ask, assumptions we rarely challenge, and architectures we have yet to architect.</p>
-      <p><b>BINAYAKVERZ</b> is an independent research platform and intellectual publication dedicated to exploring advanced software systems, full-stack development, and structural ideas that shape our digital reality.</p>
+      <p><b>SUDHEERVERZ</b> is an independent research platform and intellectual publication dedicated to exploring advanced software systems, full-stack development, and structural ideas that shape our digital reality.</p>
       <p>From scalable software engineering and web technologies to computer science and technical problem-solving, this is a space for rigorous analytical inquiry.</p>
       <p><i>We don’t just write code. We architect solutions, question assumptions, and investigate what lies beyond algorithms.</i></p>
       <br/>
@@ -104,7 +104,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,50:EC4899,100:64748B&height=32&section=header" width="100%" />
-      <h4>🔬 Independent Research at Binayakverz</h4>
+      <h4>🔬 Independent Research at Sudheerverz</h4>
       <p>Investigating computer science paradigms, technical architectures, and advanced programming concepts through independent research and documentation.</p>
     </td>
     <td width="50%" valign="top">
@@ -144,8 +144,8 @@
   <a href="https://instagram.com/sudheerverz" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" /></a>
   <a href="https://threads.net/@sudheerverz" target="_blank"><img src="https://img.shields.io/badge/Threads-18181B?style=for-the-badge&logo=threads&logoColor=white" height="28" /></a>
   <a href="https://facebook.com/sudheerverz" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" height="28" /></a>
-  <a href="https://binayakverz.substack.com" target="_blank"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" height="28" /></a>
-  <a href="https://binayakverz.medium.com" target="_blank"><img src="https://img.shields.io/badge/Medium-00AB6C?style=for-the-badge&logo=medium&logoColor=white" height="28" /></a>
+  <a href="https://sudheerverz.substack.com" target="_blank"><img src="https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" height="28" /></a>
+  <a href="https://sudheerverz.medium.com" target="_blank"><img src="https://img.shields.io/badge/Medium-00AB6C?style=for-the-badge&logo=medium&logoColor=white" height="28" /></a>
 </p>
 
 <!-- 3D Sci-Fi Terminal Footer (Blue, Pink & Gray Wave Animation) -->
